@@ -1,1 +1,2 @@
-Welcome to the official developer documentation of React for JVx applications.
+# JVx ReactUI Client
+The JVx ReactUI Client is a web application for JVx applications. It is used to dynamically render work-screens, created with the JVx framework. All layouts of JVx are supported. The client has two different menu-layouts and a login mechanism. It is possible to either run the ReactUI as standalone web application or as library to create your own react-projects or to even embed it into an existing project.
