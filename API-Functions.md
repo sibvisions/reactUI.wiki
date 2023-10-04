@@ -8,7 +8,7 @@ const api = useAPI()
 
 Sends a request to the server. 
 
-As first parameter build a request using the [request-factory-functions](../requests).
+As first parameter build a request using the [request-factory-functions](https://github.com/sibvisions/reactUI/wiki/Requests).
 
 For the second parameter use the [REQUEST_KEYWORDS](https://github.com/sibvisions/reactUI/blob/master/src/main/request/REQUEST_KEYWORDS.ts) enum.
 
