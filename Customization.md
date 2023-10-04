@@ -1,5 +1,7 @@
 When using the ReactUI as library, it is possible to fully customize your existing applications.
 
+In the [ReactUI Example Project](https://github.com/sibvisions/reactUI.example) are multiple examples explaining how to use the available features.
+
 ## More information about customizing screens, components and more
 - [Custom Screens:](https://github.com/sibvisions/reactUI.example/wiki/Custom-Screens) Add your own screens to an existing application.
 
