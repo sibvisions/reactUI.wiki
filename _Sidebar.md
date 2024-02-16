@@ -13,3 +13,7 @@
 - [Loading Screen Customization](https://github.com/sibvisions/reactUI/wiki/Loading-Screen-Customization)
 
 - [Customization](https://github.com/sibvisions/reactUI/wiki/Customization)
+
+- [Building](https://github.com/sibvisions/reactUI/wiki/Building)
+
+- [Updating Color-Scheme and Theme](https://github.com/sibvisions/reactUI/wiki/Updating-the-Style-of-Color%E2%80%90Schemes-and-Themes)
