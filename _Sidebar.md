@@ -17,3 +17,5 @@
 - [Building](https://github.com/sibvisions/reactUI/wiki/Building)
 
 - [Updating Color-Scheme and Theme](https://github.com/sibvisions/reactUI/wiki/Updating-the-Style-of-Color%E2%80%90Schemes-and-Themes)
+
+- [Publishing](https://github.com/sibvisions/reactUI/wiki/Publishing)
