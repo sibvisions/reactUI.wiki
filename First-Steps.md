@@ -1,8 +1,8 @@
 # Requirements
-- Node version: 12.1.0 or later
-- Java version: 6 or later (for the JVx application)
+- Node version: 12.1.0 or later (Node.js Download: https://nodejs.org/en/download)
+- Java version: 8 or later (for the JVx application)
 - A JVx application, running on a Java application (Jetty, Tomcat, ...) server, using JVx mobile UI
-- If you use ReactUI as lib you will need React 16.8.0 (for Hooks)
+- IDE of your choice (Visual Studio Code is recommended: https://code.visualstudio.com/download)
 
 # Getting Started
 - Clone the git repository, open it in your development environment of choice and run ```npm install``` to download the dependencies.
@@ -11,7 +11,9 @@
 
     1. config.json File
     
-        Add a file called config.json in your public folder of your project. This file will be used to send the required data to the server during the startup-request. 
+        Add a file called config.json in your public folder of your project. This file will be used to send the required data to the server during the startup-request.
+
+       **The `appName` and `baseUrl` properties are the most important properties in this file!**
         
         Example:
 
@@ -31,7 +33,7 @@
         }
         ```
 
-    2. URL
+    3. URL
 
         The parameters which are set in the config.json file, can also be set in the url, simply put the parameter after the first "/" of your url.
 
@@ -62,11 +64,18 @@ run `npm run devbundle` to create a development bundle. URL configuration is pos
 # Documentation
 
 ## API
-- [Available API functions](src/readme-files/api-functions)
-- [Available hooks](src/readme-files/hooks)
-- [Available requests](src/readme-files/requests)
+- [Available API functions](https://github.com/sibvisions/reactUI/wiki/API-Functions)
+- [Available hooks](https://github.com/sibvisions/reactUI/wiki/Hooks)
+- [Available requests](https://github.com/sibvisions/reactUI/wiki/Requests)
 ## User Interface
-- [Loading-Screen Customization](src/readme-files/loading-screen/)
+- [Loading-Screen Customization](https://github.com/sibvisions/reactUI/wiki/Loading-Screen-Customization)
 
-# Examples & Customizing
-More information about customizing screens, components and more can be found [here](https://github.com/sibvisions/reactUI.example#features)
+# Examples & Component Customizing
+More information about customizing screens, components and more can be found [here](https://github.com/sibvisions/reactUI.example/wiki#features)
+
+# Style Customizing
+The style of the ReactUI is extremely customizable, check out the [style example](https://github.com/sibvisions/reactUI.styleexample/wiki) for more info.
+[Theme Variables](https://github.com/sibvisions/reactUI.styleexample/wiki/Themes-CSS%E2%80%90Variables)
+[Color-Scheme Variables](https://github.com/sibvisions/reactUI.styleexample/wiki/Color-Schemes-CSS%E2%80%90Variables)
+
+We are also offering a [Designer](https://github.com/sibvisions/reactUIDesigner) which simplifies the creation of themes and color-schemes and directly uploads them.
