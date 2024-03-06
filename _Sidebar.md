@@ -3,7 +3,7 @@
 
 - [First Steps](https://github.com/sibvisions/reactUI/wiki/First-Steps)
 
-- [Publishing](https://github.com/sibvisions/reactUI/wiki/Setup)
+- [Setup](https://github.com/sibvisions/reactUI/wiki/Setup)
 
 # Documentation
 - [API Functions](https://github.com/sibvisions/reactUI/wiki/API-Functions)
