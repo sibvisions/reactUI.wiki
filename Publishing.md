@@ -1,5 +1,6 @@
 # Publishing new Versions to the NPM Repository
 In this section I will show you how to publish new versions to the npm repository, so lib user can download them.
+
 Attention! Do not update version numbers manually, the command will update the version automatically!
 
 1. Make sure you are logged into npm with `npm login`
